@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MPNotificationBar", "MPNotificationBar\MPNotificationBar.csproj", "{8DC76A86-390F-4A87-A6BB-7CD41BE514DE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotificationTester", "NotificationTester\NotificationTester.csproj", "{E9F35628-ACB7-463A-9980-2C1D856642AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8DC76A86-390F-4A87-A6BB-7CD41BE514DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DC76A86-390F-4A87-A6BB-7CD41BE514DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DC76A86-390F-4A87-A6BB-7CD41BE514DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DC76A86-390F-4A87-A6BB-7CD41BE514DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E9F35628-ACB7-463A-9980-2C1D856642AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9F35628-ACB7-463A-9980-2C1D856642AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9F35628-ACB7-463A-9980-2C1D856642AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9F35628-ACB7-463A-9980-2C1D856642AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

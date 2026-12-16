@@ -1,0 +1,34 @@
+# NotificationBar
+
+Global notification overlay plugin for MediaPortal 1.39 (x86 and x64). Process/window plugins can add information or warning notifications through `MPNotificationBar.NotificationBarManager`.
+
+## Package
+
+`dist/NotificationBar_Titan.mpe1` (19,396 bytes, 4 files) installs:
+
+- `MPNotificationBar.dll` to `Plugins\windows`
+- `NotificationBar.xml` and `Media\NotificationBar\Notification.png` / `Warning.png` to the Titan skin
+
+Install from MediaPortal Configuration via *Extensions -> File -> Install package*.
+
+## Status
+
+- Builds against MediaPortal 1.39 for x64 and x86 (MSBuild): 0 errors.
+- AnyCPU assembly (`MPNotificationBar.dll` 0.8.3.0).
+- MPE1 static preflight: PASS (4 package files).
+- Portable client smoke x64: PASS; MPE1 installed and plugin loaded from `Plugins\windows`.
+- Portable client smoke x86: PASS.
+- Runtime overlay verified in the x64 Titan BasicHome client: a test process plugin called `NotificationBarManager.AddNotification`; the information icon and message text render in the upper-left overlay area.
+- `CompatibleVersion` set to `1.39.0.0`; manifest `Sections` include `InstallFiles`.
+
+## Usage
+
+Plugin developers reference `MPNotificationBar.dll` and call `NotificationBarManager.AddNotification(...)` (information/warning, optional progress and time-to-live). The overlay requires a supported skin file; the included Titan skin provides it.
+
+## Building
+
+See the project solution `MPNotificationBar.sln` and `MPNotificationBar/MPNotificationBar.csproj`. Target framework is .NET Framework 4.7.2; references point to the MediaPortal 1.39 assemblies.
+
+## Origin and licence
+
+See `NOTICE.md`.
