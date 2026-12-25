@@ -1,0 +1,22 @@
+{
+  "name": "NotificationBar",
+  "id": "f96a62f8-6ece-4384-a12e-15ffdd97769e",
+  "version": [
+    0,
+    8,
+    4,
+    0
+  ],
+  "author": "GetWell",
+  "homepage": "",
+  "forum_page": "",
+  "description": "Global notification bar for MediaPortal 1.39 (Titan skin).",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/MPNotificationBar.dll",
+      "dest": "%Plugins%\\windows\\MPNotificationBar.dll",
+      "update": "OverwriteIfOlder"
+    }
+  ]
+}
