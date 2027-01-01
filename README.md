@@ -1,5 +1,13 @@
 # NotificationBar
 
+## Original project
+
+- Original repository: https://code.google.com/archive/p/mpnotificationbar/
+- Original author(s): GetWell
+- Licence: No licence file in the archived source; all rights remain with the original author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Global notification overlay plugin for MediaPortal 1.39 (x86 and x64). Process/window plugins can add information or warning notifications through `MPNotificationBar.NotificationBarManager`.
 
 ## Package
